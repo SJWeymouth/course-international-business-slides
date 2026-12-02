@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">The dollar price of the same car built in Argentina and in Brazil, before and after Brazil's devaluation</title>
+<desc id="desc">Two pairs of bars in dollars. December 1998: a car built in Argentina, $20,000; the same car built in Brazil, $20,000, at 1.21 reais per dollar. February 1999: the Argentine car, still $20,000 at one peso per dollar; the Brazilian car, $12,600, at 1.91 reais per dollar.</desc>
+<rect width="1000" height="610" fill="#ffffff"/>
+<text x="0" y="46" font-size="30" font-weight="600" letter-spacing="1.2" fill="#1f4e79">DOLLAR PRICE OF ONE CAR</text>
+<text x="0" y="122" font-size="26" font-weight="700" fill="#1f4e79" text-anchor="start" letter-spacing="1.2">DECEMBER 1998</text>
+<text x="0" y="180" font-size="32" font-weight="600" fill="#041e42" text-anchor="start">Built in Argentina</text>
+<text x="0" y="214" font-size="27" font-weight="400" fill="#5b6672" text-anchor="start">1 peso per dollar</text>
+<rect x="320" y="148" width="480.0" height="56" fill="#041e42"/>
+<text x="814.0" y="189" font-size="34" font-weight="700" fill="#041e42" text-anchor="start">$20,000</text>
+<text x="0" y="272" font-size="32" font-weight="600" fill="#041e42" text-anchor="start">Built in Brazil</text>
+<text x="0" y="306" font-size="27" font-weight="400" fill="#5b6672" text-anchor="start">1.21 reais per dollar</text>
+<rect x="320" y="240" width="479.8" height="56" fill="#041e42"/>
+<text x="813.8" y="281" font-size="34" font-weight="700" fill="#041e42" text-anchor="start">$20,000</text>
+<text x="0" y="384" font-size="26" font-weight="700" fill="#1f4e79" text-anchor="start" letter-spacing="1.2">FEBRUARY 1999</text>
+<text x="0" y="442" font-size="32" font-weight="600" fill="#041e42" text-anchor="start">Built in Argentina</text>
+<text x="0" y="476" font-size="27" font-weight="400" fill="#5b6672" text-anchor="start">1 peso per dollar</text>
+<rect x="320" y="410" width="480.0" height="56" fill="#041e42"/>
+<text x="814.0" y="451" font-size="34" font-weight="700" fill="#041e42" text-anchor="start">$20,000</text>
+<text x="0" y="534" font-size="32" font-weight="600" fill="#041e42" text-anchor="start">Built in Brazil</text>
+<text x="0" y="568" font-size="27" font-weight="400" fill="#5b6672" text-anchor="start">1.91 reais per dollar</text>
+<rect x="320" y="502" width="302.4" height="56" fill="#8a7a5c"/>
+<text x="636.4" y="543" font-size="34" font-weight="700" fill="#8a7a5c" text-anchor="start">$12,600</text>
+</svg>

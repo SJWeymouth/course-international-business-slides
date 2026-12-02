@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="430" viewBox="0 0 1600 430" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Trade and tax rules bind governments and do not cover AI firms, so governments restrict the firms on their own</title>
+<desc id="desc">Diagram of three boxes in a row: WTO and tax rules, governments, and AI firms. An arrow from the rules to governments is labeled bind. A dashed arc from the rules over to AI firms is labeled do not cover. A highlighted arrow from governments to AI firms is labeled restrict on their own. Captions: the rules were written for trade in goods and for taxing factories; governments are bound by the rules but free to act in the name of security; AI firms are not bound by the rules and are protected by their patent terms.</desc>
+<rect width="1600" height="430" fill="#ffffff"/>
+<rect x="10" y="150" width="380" height="110" fill="#1f4e79"/>
+<text x="200.0" y="216.0" font-size="29" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">WTO AND TAX RULES</text>
+<text x="200.0" y="312" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">Written for trade in goods</text>
+<text x="200.0" y="350" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">and for taxing factories</text>
+<rect x="610" y="150" width="380" height="110" fill="#041e42"/>
+<text x="800.0" y="216.0" font-size="29" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">GOVERNMENTS</text>
+<text x="800.0" y="312" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">Bound by the rules, but free</text>
+<text x="800.0" y="350" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">to act in the name of security</text>
+<rect x="1210" y="150" width="380" height="110" fill="#8a7a5c"/>
+<text x="1400.0" y="216.0" font-size="29" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">AI FIRMS</text>
+<text x="1400.0" y="312" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">Not bound by the rules,</text>
+<text x="1400.0" y="350" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">and protected by their patents</text>
+<line x1="402.0" y1="205.0" x2="574.0" y2="205.0" stroke="#041e42" stroke-width="8"/>
+<polygon points="598.0,205.0 574.0,221.8 574.0,188.2" fill="#041e42"/>
+<line x1="1002.0" y1="205.0" x2="1174.0" y2="205.0" stroke="#8a7a5c" stroke-width="8"/>
+<polygon points="1198.0,205.0 1174.0,221.8 1174.0,188.2" fill="#8a7a5c"/>
+<text x="500.0" y="183.0" font-size="24" font-weight="700" fill="#041e42" text-anchor="middle" letter-spacing="1.5">BIND</text>
+<text x="1100.0" y="155.0" font-size="22" font-weight="700" fill="#8a7a5c" text-anchor="middle" letter-spacing="1.2">RESTRICT</text>
+<text x="1100.0" y="183.0" font-size="22" font-weight="700" fill="#8a7a5c" text-anchor="middle" letter-spacing="1.2">ON THEIR OWN</text>
+<path d="M 200.0 144 C 200.0 20, 1400.0 20, 1400.0 120" fill="none" stroke="#5b6672" stroke-width="5" stroke-dasharray="16 12"/>
+<line x1="1400.0" y1="116.0" x2="1400.0" y2="124.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="1400.0,144.0 1386.0,124.0 1414.0,124.0" fill="#5b6672"/>
+<rect x="650.0" y="26" width="300" height="52" fill="#ffffff"/>
+<text x="800.0" y="61" font-size="24" font-weight="700" fill="#5b6672" text-anchor="middle" letter-spacing="1.5">DO NOT COVER</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="590" viewBox="0 0 1600 590" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Schematic of one set of shared rules beside rival techno-blocs</title>
+<desc id="desc">Two schematic panels. One set of rules: twelve circles, the governments, in a ring, each joined to one central circle labeled rules; shared rules bind every government. Rival blocs: two separate clusters, each a boundary enclosing a large circle labeled lead, squares for dominant firms, and small circles for partner governments, all joined to the lead; each bloc ties governments to dominant firms. Below the clusters, a row of five unconnected grey circles is labeled governments outside the blocs are excluded.</desc>
+<rect width="1600" height="590" fill="#ffffff"/>
+<text x="400" y="40" font-size="28" font-weight="700" fill="#1f4e79" text-anchor="middle" letter-spacing="2.5">ONE SET OF RULES</text>
+<text x="400" y="80" font-size="27" font-weight="600" fill="#041e42" text-anchor="middle">Shared rules bind every government.</text>
+<line x1="400" y1="300" x2="560.0" y2="300.0" stroke="#cdd9e6" stroke-width="4"/>
+<circle cx="560.0" cy="300.0" r="20" fill="#041e42"/>
+<line x1="400" y1="300" x2="538.6" y2="380.0" stroke="#cdd9e6" stroke-width="4"/>
+<circle cx="538.6" cy="380.0" r="20" fill="#041e42"/>
+<line x1="400" y1="300" x2="480.0" y2="438.6" stroke="#cdd9e6" stroke-width="4"/>
+<circle cx="480.0" cy="438.6" r="20" fill="#041e42"/>
+<line x1="400" y1="300" x2="400.0" y2="460.0" stroke="#cdd9e6" stroke-width="4"/>
+<circle cx="400.0" cy="460.0" r="20" fill="#041e42"/>
+<line x1="400" y1="300" x2="320.0" y2="438.6" stroke="#cdd9e6" stroke-width="4"/>
+<circle cx="320.0" cy="438.6" r="20" fill="#041e42"/>
+<line x1="400" y1="300" x2="261.4" y2="380.0" stroke="#cdd9e6" stroke-width="4"/>
+<circle cx="261.4" cy="380.0" r="20" fill="#041e42"/>
+<line x1="400" y1="300" x2="240.0" y2="300.0" stroke="#cdd9e6" stroke-width="4"/>
+<circle cx="240.0" cy="300.0" r="20" fill="#041e42"/>
+<line x1="400" y1="300" x2="261.4" y2="220.0" stroke="#cdd9e6" stroke-width="4"/>
+<circle cx="261.4" cy="220.0" r="20" fill="#041e42"/>
+<line x1="400" y1="300" x2="320.0" y2="161.4" stroke="#cdd9e6" stroke-width="4"/>
+<circle cx="320.0" cy="161.4" r="20" fill="#041e42"/>
+<line x1="400" y1="300" x2="400.0" y2="140.0" stroke="#cdd9e6" stroke-width="4"/>
+<circle cx="400.0" cy="140.0" r="20" fill="#041e42"/>
+<line x1="400" y1="300" x2="480.0" y2="161.4" stroke="#cdd9e6" stroke-width="4"/>
+<circle cx="480.0" cy="161.4" r="20" fill="#041e42"/>
+<line x1="400" y1="300" x2="538.6" y2="220.0" stroke="#cdd9e6" stroke-width="4"/>
+<circle cx="538.6" cy="220.0" r="20" fill="#041e42"/>
+<circle cx="400" cy="300" r="62" fill="#1f4e79"/>
+<text x="400" y="310" font-size="27" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="2">RULES</text>
+<line x1="800" y1="20" x2="800" y2="520" stroke="#cdd9e6" stroke-width="3"/>
+<text x="1200" y="40" font-size="28" font-weight="700" fill="#1f4e79" text-anchor="middle" letter-spacing="2.5">RIVAL BLOCS</text>
+<text x="1200" y="80" font-size="27" font-weight="600" fill="#041e42" text-anchor="middle">Each bloc ties governments to dominant firms.</text>
+<ellipse cx="1010" cy="255" rx="165" ry="140" fill="#f4f1ea" stroke="#8a7a5c" stroke-width="4"/>
+<line x1="1010" y1="245" x2="915" y2="210" stroke="#8a7a5c" stroke-width="4"/>
+<line x1="1010" y1="245" x2="1105" y2="210" stroke="#8a7a5c" stroke-width="4"/>
+<line x1="1010" y1="245" x2="910" y2="310" stroke="#8a7a5c" stroke-width="4"/>
+<line x1="1010" y1="245" x2="1010" y2="353" stroke="#8a7a5c" stroke-width="4"/>
+<line x1="1010" y1="245" x2="1110" y2="310" stroke="#8a7a5c" stroke-width="4"/>
+<rect x="891" y="186" width="48" height="48" fill="#8a7a5c"/>
+<rect x="1081" y="186" width="48" height="48" fill="#8a7a5c"/>
+<circle cx="910" cy="310" r="20" fill="#041e42"/>
+<circle cx="1010" cy="353" r="20" fill="#041e42"/>
+<circle cx="1110" cy="310" r="20" fill="#041e42"/>
+<circle cx="1010" cy="245" r="46" fill="#041e42"/>
+<text x="1010" y="252" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">LEAD</text>
+<ellipse cx="1390" cy="255" rx="165" ry="140" fill="#f4f1ea" stroke="#8a7a5c" stroke-width="4"/>
+<line x1="1390" y1="245" x2="1295" y2="210" stroke="#8a7a5c" stroke-width="4"/>
+<line x1="1390" y1="245" x2="1485" y2="210" stroke="#8a7a5c" stroke-width="4"/>
+<line x1="1390" y1="245" x2="1290" y2="310" stroke="#8a7a5c" stroke-width="4"/>
+<line x1="1390" y1="245" x2="1390" y2="353" stroke="#8a7a5c" stroke-width="4"/>
+<line x1="1390" y1="245" x2="1490" y2="310" stroke="#8a7a5c" stroke-width="4"/>
+<rect x="1271" y="186" width="48" height="48" fill="#8a7a5c"/>
+<rect x="1461" y="186" width="48" height="48" fill="#8a7a5c"/>
+<circle cx="1290" cy="310" r="20" fill="#041e42"/>
+<circle cx="1390" cy="353" r="20" fill="#041e42"/>
+<circle cx="1490" cy="310" r="20" fill="#041e42"/>
+<circle cx="1390" cy="245" r="46" fill="#041e42"/>
+<text x="1390" y="252" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">LEAD</text>
+<circle cx="1050" cy="448" r="20" fill="#5b6672" opacity="0.55"/>
+<circle cx="1125" cy="448" r="20" fill="#5b6672" opacity="0.55"/>
+<circle cx="1200" cy="448" r="20" fill="#5b6672" opacity="0.55"/>
+<circle cx="1275" cy="448" r="20" fill="#5b6672" opacity="0.55"/>
+<circle cx="1350" cy="448" r="20" fill="#5b6672" opacity="0.55"/>
+<text x="1200" y="506" font-size="27" font-weight="700" fill="#5b6672" text-anchor="middle">Governments outside the blocs are excluded.</text>
+<circle cx="610" cy="564" r="14" fill="#041e42"/><text x="634" y="572" font-size="24" font-weight="400" fill="#5b6672" text-anchor="start">government</text>
+<rect x="826" y="550" width="28" height="28" fill="#8a7a5c"/><text x="866" y="572" font-size="24" font-weight="400" fill="#5b6672" text-anchor="start">dominant firm</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="590" viewBox="0 0 1600 590" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">How a watermark is written into text, read back with a key, and applied beyond the EU</title>
+<desc id="desc">What a user in any country reads: the sentence The weather today is cold and grey. A light breeze is blowing through the trees, and the streets seem quiet. I think I'll stay home and read a novel with a cup of tea. A secret key chose one of two equally likely words, seven times: grey over overcast, light over gentle, blowing over moving, quiet over still, home over inside, novel over book, cup over mug. What a detector with the key reads: the same sentence with those seven words highlighted, and the result, 7 of 7 choices match the key, where chance alone would match about half.</desc>
+<rect width="1600" height="590" fill="#ffffff"/>
+<text x="0" y="26" font-size="25" font-weight="700" fill="#1f4e79" text-anchor="start" letter-spacing="1.6">WHAT A USER IN ANY COUNTRY READS</text>
+<text x="0" y="72" font-size="33" fill="#041e42" xml:space="preserve"><tspan>The weather today is cold and </tspan><tspan>grey</tspan><tspan>. A </tspan><tspan>light</tspan><tspan> breeze is </tspan><tspan>blowing</tspan><tspan> through the trees,</tspan></text>
+<text x="0" y="116" font-size="33" fill="#041e42" xml:space="preserve"><tspan>and the streets seem </tspan><tspan>quiet</tspan><tspan>. I think I'll stay </tspan><tspan>home</tspan><tspan> and read a </tspan><tspan>novel</tspan><tspan> with a </tspan><tspan>cup</tspan><tspan> of tea.</tspan></text>
+<text x="0" y="170" font-size="25" font-weight="700" fill="#1f4e79" text-anchor="start" letter-spacing="1.6">A SECRET KEY CHOSE ONE OF TWO EQUALLY LIKELY WORDS, SEVEN TIMES</text>
+<text x="1592" y="170" font-size="25" fill="#5b6672" text-anchor="end" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace">KEY 8F3A91C7…</text>
+<rect x="11.0" y="186" width="206.6" height="46" rx="8" fill="#ffffff" stroke="#cdd9e6" stroke-width="3"/>
+<text x="114.3" y="219" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">overcast</text>
+<rect x="11.0" y="238" width="206.6" height="46" rx="8" fill="#8a7a5c" stroke="#8a7a5c" stroke-width="3"/>
+<text x="114.3" y="271" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">grey</text>
+<rect x="239.6" y="186" width="206.6" height="46" rx="8" fill="#8a7a5c" stroke="#8a7a5c" stroke-width="3"/>
+<text x="342.9" y="219" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">light</text>
+<rect x="239.6" y="238" width="206.6" height="46" rx="8" fill="#ffffff" stroke="#cdd9e6" stroke-width="3"/>
+<text x="342.9" y="271" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">gentle</text>
+<rect x="468.1" y="186" width="206.6" height="46" rx="8" fill="#ffffff" stroke="#cdd9e6" stroke-width="3"/>
+<text x="571.4" y="219" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">moving</text>
+<rect x="468.1" y="238" width="206.6" height="46" rx="8" fill="#8a7a5c" stroke="#8a7a5c" stroke-width="3"/>
+<text x="571.4" y="271" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">blowing</text>
+<rect x="696.7" y="186" width="206.6" height="46" rx="8" fill="#8a7a5c" stroke="#8a7a5c" stroke-width="3"/>
+<text x="800.0" y="219" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">quiet</text>
+<rect x="696.7" y="238" width="206.6" height="46" rx="8" fill="#ffffff" stroke="#cdd9e6" stroke-width="3"/>
+<text x="800.0" y="271" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">still</text>
+<rect x="925.3" y="186" width="206.6" height="46" rx="8" fill="#8a7a5c" stroke="#8a7a5c" stroke-width="3"/>
+<text x="1028.6" y="219" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">home</text>
+<rect x="925.3" y="238" width="206.6" height="46" rx="8" fill="#ffffff" stroke="#cdd9e6" stroke-width="3"/>
+<text x="1028.6" y="271" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">inside</text>
+<rect x="1153.9" y="186" width="206.6" height="46" rx="8" fill="#ffffff" stroke="#cdd9e6" stroke-width="3"/>
+<text x="1257.1" y="219" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">book</text>
+<rect x="1153.9" y="238" width="206.6" height="46" rx="8" fill="#8a7a5c" stroke="#8a7a5c" stroke-width="3"/>
+<text x="1257.1" y="271" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">novel</text>
+<rect x="1382.4" y="186" width="206.6" height="46" rx="8" fill="#8a7a5c" stroke="#8a7a5c" stroke-width="3"/>
+<text x="1485.7" y="219" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">cup</text>
+<rect x="1382.4" y="238" width="206.6" height="46" rx="8" fill="#ffffff" stroke="#cdd9e6" stroke-width="3"/>
+<text x="1485.7" y="271" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">mug</text>
+<text x="0" y="326" font-size="25" font-weight="700" fill="#1f4e79" text-anchor="start" letter-spacing="1.6">WHAT A DETECTOR WITH THE KEY READS</text>
+<text x="0" y="372" font-size="33" fill="#041e42" xml:space="preserve"><tspan>The weather today is cold and </tspan><tspan fill="#8a7a5c" font-weight="700" text-decoration="underline">grey</tspan><tspan>. A </tspan><tspan fill="#8a7a5c" font-weight="700" text-decoration="underline">light</tspan><tspan> breeze is </tspan><tspan fill="#8a7a5c" font-weight="700" text-decoration="underline">blowing</tspan><tspan> through the trees,</tspan></text>
+<text x="0" y="416" font-size="33" fill="#041e42" xml:space="preserve"><tspan>and the streets seem </tspan><tspan fill="#8a7a5c" font-weight="700" text-decoration="underline">quiet</tspan><tspan>. I think I'll stay </tspan><tspan fill="#8a7a5c" font-weight="700" text-decoration="underline">home</tspan><tspan> and read a </tspan><tspan fill="#8a7a5c" font-weight="700" text-decoration="underline">novel</tspan><tspan> with a </tspan><tspan fill="#8a7a5c" font-weight="700" text-decoration="underline">cup</tspan><tspan> of tea.</tspan></text>
+<rect x="0" y="436" width="610" height="56" rx="8" fill="#8a7a5c"/>
+<text x="305" y="474" font-size="29" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">7 OF 7 CHOICES MATCH THE KEY</text>
+<text x="640" y="474" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start">Chance alone would match about half.</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="380" viewBox="0 0 1600 380" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">China's reach abroad in cloud data centers and in open AI models</title>
+<desc id="desc">Two charts. Cloud data center clusters outside China and the United States, October 2023: U.S. firms ran 219 and the Chinese firms Alibaba, Huawei, and Tencent ran 97. Downloads of open AI models in the year to spring 2026: Chinese developers supplied 41 percent and all other developers 59 percent.</desc>
+<rect width="1600" height="380" fill="#ffffff"/>
+<text x="0" y="30" font-size="25" font-weight="700" fill="#1f4e79" text-anchor="start" letter-spacing="1.6">CLOUD DATA CENTER CLUSTERS ABROAD, 2023</text>
+<text x="0" y="98" font-size="31" font-weight="400" fill="#041e42" text-anchor="start">U.S. firms</text>
+<rect x="0" y="114" width="600.0" height="64" fill="#041e42"/>
+<text x="616.0" y="164" font-size="48" font-weight="700" fill="#041e42" text-anchor="start">219</text>
+<text x="0" y="248" font-size="31" font-weight="400" fill="#041e42" text-anchor="start">Chinese firms: Alibaba, Huawei, Tencent</text>
+<rect x="0" y="264" width="265.8" height="64" fill="#8a7a5c"/>
+<text x="281.8" y="314" font-size="48" font-weight="700" fill="#8a7a5c" text-anchor="start">97</text>
+<text x="860" y="30" font-size="25" font-weight="700" fill="#1f4e79" text-anchor="start" letter-spacing="1.6">DOWNLOADS OF OPEN AI MODELS, 2025–26</text>
+<text x="860" y="98" font-size="31" font-weight="400" fill="#041e42" text-anchor="start">Chinese developers</text>
+<text x="1600" y="98" font-size="31" font-weight="400" fill="#5b6672" text-anchor="end">All other developers</text>
+<rect x="860" y="114" width="303.4" height="150" fill="#8a7a5c"/>
+<rect x="1166.4" y="114" width="433.6" height="150" fill="#cdd9e6"/>
+<text x="1011.7" y="219.0" font-size="86" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="-2">41%</text>
+<text x="1383.2" y="207.0" font-size="52" font-weight="700" fill="#041e42" text-anchor="middle">59%</text>
+<text x="860" y="310" font-size="27" font-weight="400" fill="#5b6672" text-anchor="start">DeepSeek and Alibaba's Qwen lead the Chinese models.</text>
+<line x1="770" y1="0" x2="770" y2="380" stroke="#cdd9e6" stroke-width="3"/>
+</svg>

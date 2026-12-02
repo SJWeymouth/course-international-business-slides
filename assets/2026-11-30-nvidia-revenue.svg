@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Nvidia's revenue from customers in China and in the rest of the world, fiscal 2024 to 2026</title>
+<desc id="desc">A stacked column chart of Nvidia's revenue in billions of dollars. Fiscal 2024: 61 in all, of which 12 from customers in China. Fiscal 2025: 130 in all, 25 from China. Fiscal 2026: 216 in all, 20 from China. The China part of each column is highlighted.</desc>
+<rect width="1000" height="620" fill="#ffffff"/>
+<text x="10" y="46" font-size="30" font-weight="600" letter-spacing="1.2" fill="#1f4e79">NVIDIA'S REVENUE, BILLIONS OF DOLLARS</text>
+<rect x="100.6" y="434.0" width="210" height="84.5" fill="#041e42"/>
+<rect x="100.6" y="518.6" width="210" height="21.4" fill="#8a7a5c"/>
+<text x="205.6" y="418.0" font-size="44" font-weight="700" fill="#041e42" text-anchor="middle">$61</text>
+<text x="322.6" y="540.3" font-size="32" font-weight="700" fill="#8a7a5c" text-anchor="start">$12</text>
+<text x="205.6" y="590" font-size="34" font-weight="400" fill="#041e42" text-anchor="middle">Fiscal 2024</text>
+<rect x="395.0" y="313.0" width="210" height="183.4" fill="#041e42"/>
+<rect x="395.0" y="496.4" width="210" height="43.6" fill="#8a7a5c"/>
+<text x="500.0" y="297.0" font-size="44" font-weight="700" fill="#041e42" text-anchor="middle">$130</text>
+<text x="617.0" y="529.2" font-size="32" font-weight="700" fill="#8a7a5c" text-anchor="start">$25</text>
+<text x="500.0" y="590" font-size="34" font-weight="400" fill="#041e42" text-anchor="middle">Fiscal 2025</text>
+<rect x="689.4" y="164.5" width="210" height="341.3" fill="#041e42"/>
+<rect x="689.4" y="505.8" width="210" height="34.2" fill="#8a7a5c"/>
+<text x="794.4" y="148.5" font-size="44" font-weight="700" fill="#041e42" text-anchor="middle">$216</text>
+<text x="911.4" y="533.9" font-size="32" font-weight="700" fill="#8a7a5c" text-anchor="start">$20</text>
+<text x="794.4" y="590" font-size="34" font-weight="400" fill="#041e42" text-anchor="middle">Fiscal 2026</text>
+<line x1="40" y1="540" x2="960" y2="540" stroke="#5b6672" stroke-width="2"/>
+<rect x="40" y="78" width="30" height="30" fill="#8a7a5c"/><text x="82" y="102" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="start">Customers in China</text>
+<rect x="390" y="78" width="30" height="30" fill="#041e42"/><text x="432" y="102" font-size="28" font-weight="700" fill="#041e42" text-anchor="start">Rest of the world</text>
+</svg>

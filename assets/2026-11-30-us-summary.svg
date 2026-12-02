@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="408" viewBox="0 0 1600 408" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">U.S. measures on AI, sorted into those taken alone and those taken with partners and firms</title>
+<desc id="desc">Two cards. Acting alone: 2022, limits on advanced chips for China; 2024, law forcing a sale of TikTok; 2025, chip limits for every country. Acting with partners and firms, highlighted: 2023, Japan and the Netherlands match the limits on chip machines; 2025, chips for the UAE and Saudi Arabia in exchange for capital and energy; 2025, Pax Silica declaration on AI supply chains.</desc>
+<rect width="1600" height="408" fill="#ffffff"/>
+<rect x="2.0" y="2" width="766.0" height="404" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<rect x="2.0" y="2" width="766.0" height="64" fill="#041e42"/>
+<text x="385.0" y="46" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="2">ACTING ALONE</text>
+<text x="36.0" y="135.0" font-size="38" font-weight="700" fill="#041e42" text-anchor="start">2022</text>
+<text x="160.0" y="133.0" font-size="31" font-weight="400" fill="#041e42" text-anchor="start">Limits on advanced chips for China</text>
+<line x1="30.0" y1="174" x2="740.0" y2="174" stroke="#cdd9e6" stroke-width="2"/>
+<text x="36.0" y="239.0" font-size="38" font-weight="700" fill="#041e42" text-anchor="start">2024</text>
+<text x="160.0" y="237.0" font-size="31" font-weight="400" fill="#041e42" text-anchor="start">Law forcing a sale of TikTok</text>
+<line x1="30.0" y1="278" x2="740.0" y2="278" stroke="#cdd9e6" stroke-width="2"/>
+<text x="36.0" y="343.0" font-size="38" font-weight="700" fill="#041e42" text-anchor="start">2025</text>
+<text x="160.0" y="341.0" font-size="31" font-weight="400" fill="#041e42" text-anchor="start">Chip limits for every country</text>
+<rect x="832.0" y="2" width="766.0" height="404" fill="#ffffff" stroke="#8a7a5c" stroke-width="4"/>
+<rect x="832.0" y="2" width="766.0" height="64" fill="#8a7a5c"/>
+<text x="1215.0" y="46" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="2">ACTING WITH PARTNERS AND FIRMS</text>
+<text x="866.0" y="135.0" font-size="38" font-weight="700" fill="#8a7a5c" text-anchor="start">2023</text>
+<text x="990.0" y="114.0" font-size="31" font-weight="400" fill="#041e42" text-anchor="start">Japan and the Netherlands match</text>
+<text x="990.0" y="152.0" font-size="31" font-weight="400" fill="#041e42" text-anchor="start">the limits on chip machines</text>
+<line x1="860.0" y1="174" x2="1570.0" y2="174" stroke="#cdd9e6" stroke-width="2"/>
+<text x="866.0" y="239.0" font-size="38" font-weight="700" fill="#8a7a5c" text-anchor="start">2025</text>
+<text x="990.0" y="218.0" font-size="31" font-weight="400" fill="#041e42" text-anchor="start">Chips for the UAE and Saudi Arabia</text>
+<text x="990.0" y="256.0" font-size="31" font-weight="400" fill="#041e42" text-anchor="start">in exchange for capital and energy</text>
+<line x1="860.0" y1="278" x2="1570.0" y2="278" stroke="#cdd9e6" stroke-width="2"/>
+<text x="866.0" y="343.0" font-size="38" font-weight="700" fill="#8a7a5c" text-anchor="start">2025</text>
+<text x="990.0" y="322.0" font-size="31" font-weight="400" fill="#041e42" text-anchor="start">Pax Silica declaration</text>
+<text x="990.0" y="360.0" font-size="31" font-weight="400" fill="#041e42" text-anchor="start">on AI supply chains</text>
+</svg>

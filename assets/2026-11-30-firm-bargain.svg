@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="372" viewBox="0 0 1600 372" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">What a techno-bloc gives a frontier AI firm and what it costs the firm</title>
+<desc id="desc">Two cards. A bloc gives the firm: markets abroad, opened by its government; cheap energy and capital from partners; rules that keep rivals out. A bloc costs the firm, highlighted: markets on the other side, as with Nvidia in China; government pressure on its terms, as with Anthropic; the government as shareholder, as with Intel.</desc>
+<rect width="1600" height="372" fill="#ffffff"/>
+<rect x="2.0" y="2" width="766.0" height="368" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<rect x="2.0" y="2" width="766.0" height="64" fill="#041e42"/>
+<text x="385.0" y="46" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="2">A BLOC GIVES THE FIRM</text>
+<text x="36.0" y="127.0" font-size="32" font-weight="400" fill="#041e42" text-anchor="start">Markets abroad, opened by its government</text>
+<line x1="30.0" y1="162" x2="740.0" y2="162" stroke="#cdd9e6" stroke-width="2"/>
+<text x="36.0" y="219.0" font-size="32" font-weight="400" fill="#041e42" text-anchor="start">Cheap energy and capital from partners</text>
+<line x1="30.0" y1="254" x2="740.0" y2="254" stroke="#cdd9e6" stroke-width="2"/>
+<text x="36.0" y="311.0" font-size="32" font-weight="400" fill="#041e42" text-anchor="start">Rules that keep rivals out</text>
+<rect x="832.0" y="2" width="766.0" height="368" fill="#ffffff" stroke="#8a7a5c" stroke-width="4"/>
+<rect x="832.0" y="2" width="766.0" height="64" fill="#8a7a5c"/>
+<text x="1215.0" y="46" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="2">A BLOC COSTS THE FIRM</text>
+<text x="866.0" y="127.0" font-size="32" font-weight="400" fill="#041e42" text-anchor="start">Markets on the other side: Nvidia in China</text>
+<line x1="860.0" y1="162" x2="1570.0" y2="162" stroke="#cdd9e6" stroke-width="2"/>
+<text x="866.0" y="219.0" font-size="32" font-weight="400" fill="#041e42" text-anchor="start">Government pressure on its terms: Anthropic</text>
+<line x1="860.0" y1="254" x2="1570.0" y2="254" stroke="#cdd9e6" stroke-width="2"/>
+<text x="866.0" y="311.0" font-size="32" font-weight="400" fill="#041e42" text-anchor="start">The government as shareholder: Intel</text>
+</svg>

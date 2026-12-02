@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">What CUDA does</title>
+<desc id="desc">Diagram in three steps. First, three lines of a developer's program in PyTorch: import torch, model = build_model(), and model.to("cuda"), with the word cuda highlighted. Second, a band: CUDA turns the program into instructions for the chip. Third, two chips: on an Nvidia chip the program runs; on an AMD or Intel chip the license forbids it.</desc>
+<rect width="1000" height="640" fill="#ffffff"/>
+<text x="0" y="26" font-size="25" font-weight="700" fill="#1f4e79" text-anchor="start" letter-spacing="1.6">AN AI DEVELOPER WRITES THIS</text>
+<rect x="0" y="42" width="1000" height="176" rx="10" fill="#041e42"/>
+<text x="34" y="96" font-size="36" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#ffffff">import torch</tspan></text>
+<text x="34" y="144" font-size="36" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#ffffff">model = build_model()</tspan></text>
+<text x="34" y="192" font-size="36" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#ffffff">model.to(</tspan><tspan fill="#e6c97a" font-weight="700">"cuda"</tspan><tspan fill="#ffffff">)</tspan></text>
+<text x="970" y="192" font-size="24" font-weight="400" fill="#b7c6d9" text-anchor="end">PyTorch, a widely used AI toolkit</text>
+<line x1="500.0" y1="226.0" x2="500.0" y2="246.0" stroke="#5b6672" stroke-width="8"/>
+<polygon points="500.0,268.0 484.6,246.0 515.4,246.0" fill="#5b6672"/>
+<rect x="0" y="276" width="1000" height="92" fill="#8a7a5c"/>
+<text x="500.0" y="334" font-size="32" font-weight="700" fill="#ffffff" text-anchor="middle">CUDA turns the program into instructions for the chip.</text>
+<line x1="235.0" y1="376.0" x2="235.0" y2="422.0" stroke="#041e42" stroke-width="8"/>
+<polygon points="235.0,444.0 219.6,422.0 250.4,422.0" fill="#041e42"/>
+<line x1="765.0" y1="376" x2="765.0" y2="444" stroke="#5b6672" stroke-width="8" stroke-dasharray="14 10"/>
+<circle cx="765.0" cy="410.0" r="24" fill="#ffffff" stroke="#5b6672" stroke-width="5"/>
+<line x1="754.0" y1="399.0" x2="776.0" y2="421.0" stroke="#5b6672" stroke-width="6"/><line x1="754.0" y1="421.0" x2="776.0" y2="399.0" stroke="#5b6672" stroke-width="6"/>
+<rect x="0" y="452" width="470" height="180" fill="#041e42"/>
+<text x="235.0" y="528" font-size="40" font-weight="700" fill="#ffffff" text-anchor="middle">Nvidia chip</text>
+<text x="235.0" y="580" font-size="30" font-weight="400" fill="#ffffff" text-anchor="middle">The program runs.</text>
+<rect x="533" y="455" width="464" height="174" fill="#ffffff" stroke="#5b6672" stroke-width="5" stroke-dasharray="14 10"/>
+<text x="765.0" y="528" font-size="40" font-weight="700" fill="#5b6672" text-anchor="middle">AMD or Intel chip</text>
+<text x="765.0" y="580" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">Nvidia's license forbids it.</text>
+</svg>

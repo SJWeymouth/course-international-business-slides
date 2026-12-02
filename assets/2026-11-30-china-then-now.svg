@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">China's digital exports, then and now</title>
+<desc id="desc">Two cards joined by an arrow. Then, infrastructure: undersea cables and 5G networks, 97 cloud data center clusters abroad, and surveillance systems, as in Islamabad. Now, highlighted, AI models: 41 percent of open AI model downloads come from Chinese developers, including DeepSeek, Qwen, and Kimi.</desc>
+<rect width="1600" height="420" fill="#ffffff"/>
+<rect x="2" y="2" width="696" height="416" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<rect x="2" y="2" width="696" height="66" fill="#041e42"/>
+<text x="350.0" y="47" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="2.5">THEN: INFRASTRUCTURE</text>
+<text x="350.0" y="160" font-size="36" font-weight="600" fill="#041e42" text-anchor="middle">Undersea cables and 5G networks</text>
+<text x="350.0" y="246" font-size="36" font-weight="600" fill="#041e42" text-anchor="middle">97 cloud data center clusters abroad</text>
+<text x="350.0" y="332" font-size="36" font-weight="600" fill="#041e42" text-anchor="middle">Surveillance systems, as in Islamabad</text>
+<rect x="902" y="2" width="696" height="416" fill="#ffffff" stroke="#8a7a5c" stroke-width="4"/>
+<rect x="902" y="2" width="696" height="66" fill="#8a7a5c"/>
+<text x="1250.0" y="47" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="2.5">NOW: AI MODELS</text>
+<text x="1250.0" y="190" font-size="104" font-weight="700" fill="#8a7a5c" text-anchor="middle" letter-spacing="-2">41%</text>
+<text x="1250.0" y="250" font-size="34" font-weight="600" fill="#041e42" text-anchor="middle">of open AI model downloads</text>
+<text x="1250.0" y="294" font-size="34" font-weight="600" fill="#041e42" text-anchor="middle">come from Chinese developers</text>
+<text x="1250.0" y="366" font-size="28" font-weight="700" fill="#5b6672" text-anchor="middle" letter-spacing="2">DeepSeek · Qwen · Kimi</text>
+<line x1="730.0" y1="210.0" x2="836.0" y2="210.0" stroke="#8a7a5c" stroke-width="12"/>
+<polygon points="870.0,210.0 836.0,233.8 836.0,186.2" fill="#8a7a5c"/>
+</svg>
